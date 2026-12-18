@@ -68,8 +68,3 @@ public class Order {
 }
 ```
 사용자와 주문, 주문과 상품이 `1:N`관계다. 이 관계를 표현하는데 사용했다.
-
-## 참조
-• [Hibernate 7 소개서](https://docs.hibernate.org/orm/7.0/introduction/html_single/) (현재 버전, Associations 장)  
-• [Hibernate User Guide: Associations](https://docs.hibernate.org/orm/5.2/userguide/html_single/chapters/domain/associations.html) (예제와 실행되는 SQL까지 나와 있어서 이해하기 좋아요. 버전은 예전이지만 내용은 그대로예요)  
-• [Jakarta Persistence 3.2 명세](https://jakarta.ee/specifications/persistence/3.2/)  
