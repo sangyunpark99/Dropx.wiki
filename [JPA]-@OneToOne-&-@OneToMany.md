@@ -19,6 +19,7 @@ public class Order {
 }
 ```
 Order 엔티티에서 User 엔티티에 @JoinColumn 어노테이션을 추가할 경우, Order 테이블에 user_id로 외래키가 생기게 된다.
+사용자와 주문은 1:N 관계이지만 예시를 들고자 현 상황을 추가한다.
 
 ## @OneToMany란?
 **일대다 관계**를 의미하며, DB의 외래키가 N에 존재하기 때문에 보통 N쪽에 `@ManyToOne`을 두고 연관관계의 주인으로 한다.  
