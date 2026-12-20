@@ -1,3 +1,5 @@
+`2026-12-20[일]`
+
 ## CaseCade와 OrphanRemoval
 `casecade`는 부모 엔티티에 적용되는 `persist`, `remove`같은 `EntityManger` 작업을 연관된 자식 객체에도 그대로 전파하는 설정이다.  
 `orphanRemoval`은 부모 엔티티와 관계가 끊어진 자식 엔티티(고아 객체)를 DB에서 지우는 설정이다.  
