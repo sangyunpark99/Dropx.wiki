@@ -47,6 +47,10 @@ public class Order {
 
     private LocalDateTime createdAt;
 
+    public void addOrderItem(OrderItem orderItem) {
+        this.orderItems.add(orderItem);
+        orderItem.assignOrder(this);
+    }
 }
 ```
 
@@ -71,5 +75,5 @@ public class Product {
     ...
 }
 ```
-
-아직 작성중...
+`Order`과 `Product`의 `N:M`관계는 주문으로부터 시작하기 때문에 연관관계 편의 메서드를 `Order` 엔티티에 추가했다.  
+`Product` 엔티티에서 `OrderItem`을 조회할 일이 없을 것 같아서 필드에 따로 추가하진 않았다.
