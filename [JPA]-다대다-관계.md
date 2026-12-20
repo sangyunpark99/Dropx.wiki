@@ -53,6 +53,7 @@ public class Order {
     }
 }
 ```
+`OrderItem`은 항상 `Order`객체가 생기는 시점부터 생기기 때문에 `Order`와 `OrderItem`의 연관관계 편의 메서드는 `Order`엔티티에 두어 관리한다.
 
 ```java
 @Entity
@@ -75,5 +76,4 @@ public class Product {
     ...
 }
 ```
-`Order`과 `Product`의 `N:M`관계는 주문으로부터 시작하기 때문에 연관관계 편의 메서드를 `Order` 엔티티에 추가했다.  
-`Product` 엔티티에서 `OrderItem`을 조회할 일이 없을 것 같아서 필드에 따로 추가하진 않았다.
+`Product` 엔티티에서 `OrderItem`을 조회할 일이 없을 것 같아서 필드에 따로 추가하진 않는다.
