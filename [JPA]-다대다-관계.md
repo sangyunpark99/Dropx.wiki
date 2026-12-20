@@ -1,3 +1,4 @@
+`2026-12-20[일]`
 ## JPA에서 다대다 관계
 JPA는 `@ManyToMany` 어노테이션을 활용해 다대다 관계에서 중간 테이블을 제공한다.  
 하지만 `@ManyToMany`로 인해 생성된 중간 테이블에는 연관된 엔티티의 id값만 들어가고 컬럼 정보를 추가할 수 없다. 그래서 보통 `@ManyToMany`대신 중간 엔티티를 두고, `@OneToMany`와 `@ManyToOne`관계 두 개로 나누어 매핑한다. (`Order 1:N OrderItem N:1 Product`)
