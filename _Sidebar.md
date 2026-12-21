@@ -1,16 +1,17 @@
-### 개념 & 적용
+## 개념 & 적용
 
-**JPA**
+### JPA
 - [[JPA] @OneToOne & @OneToMany](https://github.com/sangyunpark99/Dropx/wiki/%5BJPA%5D-@OneToOne-&-@OneToMany)
 - [[JPA] 연관관계 편의 메서드](https://github.com/sangyunpark99/Dropx/wiki/%5BJPA%5D-%EC%97%B0%EA%B4%80%EA%B4%80%EA%B3%84-%ED%8E%B8%EC%9D%98-%EB%A9%94%EC%84%9C%EB%93%9C)
 - [[JPA] 다대다 관계](https://github.com/sangyunpark99/Dropx/wiki/%5BJPA%5D-%EB%8B%A4%EB%8C%80%EB%8B%A4-%EA%B4%80%EA%B3%84)
 - [[JPA] Cascade와 OrphanRemoval](https://github.com/sangyunpark99/Dropx/wiki/%5BJPA%5D-CaseCade%EC%99%80-OrphanRemoval)
 
-**Design Pattern**
+### Design Pattern
+
 -
-### 설계
+## 설계
 - [프로젝트 1차 설계](https://github.com/sangyunpark99/Dropx/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-1%EC%B0%A8-%EC%84%A4%EA%B3%84%EC%95%88)
 
-### 문제 해결
+## 문제 해결
 
-### 성능 개선
+## 성능 개선
